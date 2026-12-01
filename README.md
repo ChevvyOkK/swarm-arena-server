@@ -1,5 +1,9 @@
 # SwarmArena — server
 
+![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+
+**Live client (connects to this server):** https://swarm-arena-client-am3r0wwh7-chevvy-okda.vercel.app
+
 Real-time multiplayer arena game server (agar.io-style: move around a shared
 2D world, eat food to grow, eat smaller players, avoid bigger ones). Rust,
 `axum`, `tokio`, one WebSocket per player, authoritative server tick at 20Hz.
